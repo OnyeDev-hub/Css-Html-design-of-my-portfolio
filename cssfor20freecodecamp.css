@@ -1,0 +1,49 @@
+#navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #333;
+  padding: 1rem;
+  z-index: 1000;
+}
+
+#navbar {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+section {
+  padding: 100px 20px;
+  min-height: 100vh;
+}
+
+#welcome-section {
+  background: lightblue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+}
+
+#projects {
+  background: lightgray;
+}
+
+.project-title {
+  background: white;
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 8%;
+}
+
+@media (max-width: 600px) {
+  body {
+    font-size: 16px;
+  }
+  #navbar {
+    padding: 0.5rem;
+  }
+}
